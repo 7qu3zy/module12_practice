@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Activity Diagram Library FINAL">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" connect="1" arrows="1">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Nodes -->
+        <mxCell id="start" value="Start" style="ellipse;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="100" y="40" width="100" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="step1" value="Reader comes to library" style="rounded=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="80" y="120" width="220" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="decision1" value="Has library card?" style="rhombus;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="90" y="200" width="200" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="createCard" value="Create library card" style="rounded=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="340" y="210" width="220" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="selectBook" value="Select book" style="rounded=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="90" y="310" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="decision2" value="Book available?" style="rhombus;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="90" y="390" width="200" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="chooseAnother" value="Choose another book" style="rounded=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="340" y="400" width="220" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="register" value="Register loan" style="rounded=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="90" y="500" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="receive" value="Receive book" style="rounded=1;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="90" y="580" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="end" value="End" style="ellipse;whiteSpace=wrap" vertex="1" parent="1">
+          <mxGeometry x="110" y="660" width="100" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell edge="1" parent="1" source="start" target="step1" style="endArrow=block"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell edge="1" parent="1" source="step1" target="decision1" style="endArrow=block"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell edge="1" parent="1" source="decision1" target="selectBook" value="Yes" style="endArrow=block"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell edge="1" parent="1" source="decision1" target="createCard" value="No" style="endArrow=block"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell edge="1" parent="1" source="createCard" target="selectBook" style="endArrow=block"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell edge="1" parent="1" source="selectBook" target="decision2" style="endArrow=block"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell edge="1" parent="1" source="decision2" target="register" value="Yes" style="endArrow=block"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell edge="1" parent="1" source="decision2" target="chooseAnother" value="No" style="endArrow=block"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell edge="1" parent="1" source="chooseAnother" target="selectBook" style="endArrow=block"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell edge="1" parent="1" source="register" target="receive" style="endArrow=block"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell edge="1" parent="1" source="receive" target="end" style="endArrow=block"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
